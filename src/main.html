@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="output.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="h-screen w-screen bg-cyan-300 flex justify-center items-center">
+      <div
+        id="app-box"
+        class="main-app bg-linear-to-r from-cyan-200 from-40% to-sky-300 h-auto min-w-[350px] rounded-2xl flex flex-col p-4 shadow-2xl space-y-2"
+      >
+        <h1
+          class="text-amber-700 text-2xl font-semibold font-serif text-center"
+        >
+          WEATHER APP
+        </h1>
+        <div class="seach-header space-x-1 sm:space-x-2 md:space-x-2">
+          <input
+            id="city-input"
+            type="text"
+            placeholder="Enter City Name"
+            class="bg-blue-100 p-2 w-3/4 rounded-md font-normal border border-blue-500 hover:border-blue-500 focus:border-blue-500 outline-none"
+          />
+          <button
+            id="get-weather"
+            type="submit"
+            class="bg-blue-800 active:bg-blue-500 text-white p-2 rounded-md cursor-pointer"
+          >
+            Search
+          </button>
+        </div>
+        <div class="content flex justify-center w-full">
+          <div class="city-name w-1/2 p-2 flex items-center">
+            <h1 id="city-name" class="text-xl wrap-break-word hidden">
+              London
+            </h1>
+          </div>
+          <div
+            id="weather-image"
+            class="weather-image hidden w-1/2 justify-center"
+          >
+            <img
+              src="../assests/images.jpg"
+              class="w-full max-h-24 object-cover"
+            />
+          </div>
+        </div>
+
+        <div
+          id="weather-info"
+          class="weather-info flex-col justify-center items-center hidden"
+        >
+          <span id="temperature"></span>
+          <span id="description"></span>
+          <span id="aqi"></span>
+        </div>
+        <p id="error-message" class="hidden text-center text-red-600">
+          City not found. Please try again.
+        </p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

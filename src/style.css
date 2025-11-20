@@ -1,0 +1,28 @@
+/* Custom Weather Backgrounds */
+.bg-clear {
+  background: linear-gradient(to top right, #fceabb, #f8b500, #87ceeb);
+}
+
+.bg-clouds {
+  background: linear-gradient(to bottom, #d7d2cc, #304352);
+}
+
+.bg-rain {
+  background: linear-gradient(to bottom, #4b79a1, #283e51);
+}
+
+.bg-snow {
+  background: linear-gradient(to bottom right, #e6f1ff, #c9d6ff, #e2ebf0);
+}
+
+.bg-thunder {
+  background: linear-gradient(to bottom, #232526, #414345);
+}
+
+.bg-mist {
+  background: linear-gradient(to bottom, #e0eafc, #cfdef3);
+}
+
+#app-box {
+  transition: background 0.8s ease;
+}
